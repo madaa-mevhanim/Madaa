@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://madaa-mevhanim.github.io/Madaa/sitemap.xml
